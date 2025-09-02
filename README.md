@@ -9,7 +9,7 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/mohak-kukal-91070328a" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mohak-kukal-91070328a" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/mohak-kukal/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mohak-kukal-91070328a" height="30" width="40" /></a>
 <a href="https://www.leetcode.com/mohak_kukal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="mohak_kukal" height="30" width="40" /></a>
 </p>
 
