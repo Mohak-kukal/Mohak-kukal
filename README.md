@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Mohak Kukal</h1>
-<h3 align="center">3rd Year Undergrad Student at BMS Institute of Technology and Management,Bengaluru</h3>
+<h3 align="center">4th Year Undergrad Student at BMS Institute of Technology and Management,Bengaluru</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=mohak-kukal&label=Profile%20views&color=0e75b6&style=flat" alt="mohak-kukal" /> </p>
 
